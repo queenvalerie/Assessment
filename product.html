@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page</title>
+  <link rel="stylesheet" href="css/bootstrap-grid.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: rgb(240, 233, 237);
+    }
+    #container {
+      width: 100%;
+    }
+    img {
+      height: 200px;
+      width: 180px;
+    }
+    #navigation {
+      background-color: rgb(233, 151, 177);
+      display: flex;
+      list-style-type: none;
+      padding: 25px;
+      width: 100%;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 70px;
+    }
+    #navigation a {
+      text-decoration: none;
+      color: black;
+      font-family: helvetica;
+      justify-content: right;
+      align-items: center;
+      margin-left: 100px;
+      margin-right: 100px;
+      display: flex;
+    }
+    #navigation li {
+      display: inline-block;
+      margin-right: 100px;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    #navigation ul li {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+    #footer {
+      display: flex;
+      justify-content: center;
+      background-color: rgb(233, 151, 177);
+      margin-top: 800px;
+      bottom: 0;
+      padding: 20px;
+      width: 100%;
+      font-family: verdana;
+    }
+    .row {
+      padding: 20px;
+      margin: 40px;
+      gap: 50px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      justify-content: center;
+      background-color: rgb(255, 255, 255, 0.8);
+      border-radius: 10px;
+      height: 500px;
+    }
+
+    .card-title {
+      justify-content: left;
+      text-align: center;
+      font-family: 'Trebuchet MS';
+      font-size: 20px;
+      margin-top: 10px;
+      margin-bottom: -30px;
+    }
+
+    p {
+      text-align: center;
+      font-size: 20px;
+      font-family: consolas;
+      color: rgb(159, 21, 102);
+      font-weight: bold;
+      margin-bottom: 30px;
+
+    }
+
+    .card-text {
+      justify-content: center;
+      text-align: center;
+      font-family: verdana;
+      font-size: 20px;
+    }
+
+    .card-text-row2 {
+      justify-content: center;
+      text-align: center;
+      font-family: verdana;
+      font-size: 20px;
+      margin-top: 90px;
+    }
+
+    .card-img {
+      margin-left: 20px;
+    }
+
+    input[type=submit] {
+      margin-top: 10px;
+      margin-left: 15px;
+      justify-content: center;
+      text-align: center;
+      height: 40px;
+      width: 240px;
+      padding: 10px;
+      background-color: rgb(204, 68, 152);
+      text-decoration: none;
+      font-family: helvetica;
+      font-size: 17px;
+      border-radius: 10px;
+      color: white;
+      font-weight: bold;
+
+
+    }
+  </style>
+</head>
+
+<body>
+  <div id="container">
+    <center><img src="blklogocropped-removebg-preview.png" id="blkLogo" height="200px" width="250px"></center>
+    <div id="navigation">
+      <li><a href="index.html" href="index.html">Home</a></li>
+      <li><a href="product.html">Products</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </div>
+
+
+    <div class="row">
+      <div class="card" style="width: 18rem;">
+        <img src="Blk Cosmetics Color Adapting Lip And Cheek Oil Berry.jpg" class="card-img">
+        <div class="card-body">
+          <h5 class="card-title">Color Adaptating Oil</h5><br>
+          <p>Berry</p>
+          <p class="card-text">₱ 349</p>
+          <input type="submit" value="Add to Cart"><br>
+          <input type="submit" value="Buy Now">
+
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="Blk Cosmetics Fresh Color Adapting Lip And Cheek Oil.jpg" class="card-img">
+        <div class="card-body">
+          <h5 class="card-title">Color Adaptating Oil</h5><br>
+          <p>Fresh</p>
+          <p class="card-text">₱ 349</p>
+          <input type="submit" value="Add to Cart"><br>
+          <input type="submit" value="Buy Now">
+
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="lip and cheeck water tint - apple.jpg" class="card-img">
+        <div class="card-body">
+          <h5 class="card-title">Lip and Cheek Oil</h5><br>
+          <p>Apple</p>
+          <p class="card-text">₱ 399</p>
+          <input type="submit" value="Add to Cart"><br>
+          <input type="submit" value="Buy Now">
+
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;">
+        <img src="lip and cheeck water tint - cherry.jpg" class="card-img">
+        <div class="card-body">
+          <h5 class="card-title">Lip and Cheek Oil</h5><br>
+          <p>Cherry</p>
+          <p class="card-text">₱ 399</p>
+          <input type="submit" value="Add to Cart"><br>
+          <input type="submit" value="Buy Now">
+
+        </div>
+      </div>
+
+
+
+      <div class="row">
+        <div class="card" style="width: 18rem;">
+          <img src="BLK Glossdrip.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Glossdrip</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="BLK Airy Matte Tint.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Airy Matte Tint</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="Glossy Serum Stick - Orchid.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Glossy Serum Stick</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="BLK Cosmetics Pillow Matte Lipstick.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Pillow Matte Lipstick</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+      </div>
+
+
+      <div class="row">
+        <div class="card" style="width: 18rem;">
+          <img src="BLK Color Stick.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Color Stick</h5>
+            <p class="card-text-row2">₱ 499</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="foundation.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Blk Foundation</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="Blk Cosmetics Daydream False Lash Mascara Remover.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">False Lash Mascara</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+          <img src="blk cosmetics Waterproof Gel Eyeliner - cosy australia.jpg" class="card-img">
+          <div class="card-body">
+            <h5 class="card-title">Waterproof Gel Eyeliner</h5>
+            <p class="card-text-row2">₱ 399</p>
+            <input type="submit" value="Add to Cart"><br>
+            <input type="submit" value="Buy Now">
+
+          </div>
+        </div>
+      </div>
+
+      <div id="footer">
+        Copyright © 2025 Blk Online Store. All rights reserved.
+      </div>
+
+
+
+
+    </div>
+
+
+</body>
+
+</html>
